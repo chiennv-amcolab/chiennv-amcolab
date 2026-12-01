@@ -25,15 +25,15 @@ Most of my work lives in private organization repositories, which GitHub's publi
 <!--STATS:START-->
 | Metric | Value |
 |---|---:|
-| Commits (excluding merges) | 1,403 |
+| Commits (excluding merges) | 1,404 |
 | Merge commits | 1,399 |
 | Repositories | 67 |
 | Organizations | 3 |
-| Lines added / removed | 319,774 / 63,661 |
+| Lines added / removed | 320,304 / 63,762 |
 | Commits in 2023 | 76 |
 | Commits in 2024 | 357 |
 | Commits in 2025 | 504 |
-| Commits in 2026 | 466 |
+| Commits in 2026 | 467 |
 <!--STATS:END-->
 
 </details>
