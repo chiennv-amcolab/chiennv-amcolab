@@ -1,10 +1,10 @@
 {
-  "commits": 1425,
-  "merge_commits": 1405,
+  "commits": 1427,
+  "merge_commits": 1406,
   "repositories": 67,
   "organizations": 3,
-  "lines_added": 327053,
-  "lines_removed": 64212,
+  "lines_added": 327191,
+  "lines_removed": 64217,
   "bulk_commits_excluded": 10,
   "years": [
     [
@@ -21,7 +21,7 @@
     ],
     [
       "2026",
-      488
+      490
     ]
   ],
   "months": [
@@ -71,7 +71,7 @@
     ],
     [
       "2026-12",
-      27
+      29
     ]
   ],
   "active_days": 445,
@@ -94,7 +94,7 @@
     ],
     [
       "Ruby",
-      23.7,
+      23.6,
       "#e0433c"
     ],
     [
@@ -123,6 +123,6 @@
       "#8f8bb0"
     ]
   ],
-  "pull_requests": 931,
+  "pull_requests": 933,
   "updated": "2026-12-04"
 }
