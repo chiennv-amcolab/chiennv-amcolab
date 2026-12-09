@@ -1,10 +1,10 @@
 {
-  "commits": 1450,
-  "merge_commits": 1436,
+  "commits": 1461,
+  "merge_commits": 1440,
   "repositories": 67,
   "organizations": 3,
-  "lines_added": 330462,
-  "lines_removed": 64344,
+  "lines_added": 335026,
+  "lines_removed": 64862,
   "bulk_commits_excluded": 10,
   "years": [
     [
@@ -21,7 +21,7 @@
     ],
     [
       "2026",
-      513
+      524
     ]
   ],
   "months": [
@@ -71,7 +71,7 @@
     ],
     [
       "2026-12",
-      52
+      63
     ]
   ],
   "active_days": 448,
@@ -89,22 +89,22 @@
   "languages": [
     [
       "Python",
-      28.5,
+      29.3,
       "#3572A5"
     ],
     [
       "Ruby",
-      23.3,
+      23.1,
       "#e0433c"
     ],
     [
       "TypeScript",
-      20.7,
+      20.6,
       "#3178c6"
     ],
     [
       "JavaScript",
-      12.6,
+      12.4,
       "#f1e05a"
     ],
     [
@@ -114,7 +114,7 @@
     ],
     [
       "Shell",
-      1.7,
+      1.5,
       "#89e051"
     ],
     [
@@ -123,6 +123,6 @@
       "#8f8bb0"
     ]
   ],
-  "pull_requests": 967,
-  "updated": "2026-12-09"
+  "pull_requests": 978,
+  "updated": "2026-12-10"
 }
