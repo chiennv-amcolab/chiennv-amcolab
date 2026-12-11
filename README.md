@@ -76,7 +76,7 @@
 | Merge commits | 1,440 |
 | Pull requests | 978 |
 | Days with commits | 448 |
-| Current / longest streak (days) | 3 / 12 |
+| Current / longest streak (days) | 0 / 12 |
 | Repositories | 67 |
 | Organizations | 3 |
 | Lines added / removed | 335,026 / 64,862 |
