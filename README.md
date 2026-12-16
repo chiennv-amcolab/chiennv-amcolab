@@ -72,18 +72,18 @@
 <!--STATS:START-->
 | Metric | Value |
 |---|---:|
-| Commits (excluding merges) | 1,490 |
+| Commits (excluding merges) | 1,498 |
 | Merge commits | 1,448 |
-| Pull requests | 996 |
+| Pull requests | 1,006 |
 | Days with commits | 451 |
 | Current / longest streak (days) | 2 / 12 |
 | Repositories | 67 |
 | Organizations | 3 |
-| Lines added / removed | 342,753 / 65,259 |
+| Lines added / removed | 344,225 / 65,532 |
 | Commits in 2023 | 76 |
 | Commits in 2024 | 357 |
 | Commits in 2025 | 504 |
-| Commits in 2026 | 553 |
+| Commits in 2026 | 561 |
 <!--STATS:END-->
 
 </details>
