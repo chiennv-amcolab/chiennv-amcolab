@@ -77,9 +77,9 @@
   "active_days": 460,
   "first_commit": "2023-07-24",
   "current_streak": {
-    "length": 5,
-    "start": "2026-12-21",
-    "end": "2026-12-25"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 12,
@@ -124,5 +124,5 @@
     ]
   ],
   "pull_requests": 1127,
-  "updated": "2026-12-25"
+  "updated": "2026-12-27"
 }
