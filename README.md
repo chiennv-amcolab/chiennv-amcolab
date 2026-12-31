@@ -74,7 +74,7 @@
 |---|---:|
 | Commits (excluding merges) | 1,775 |
 | Merge commits | 1,474 |
-| Pull requests | 1,163 |
+| Pull requests | 1,164 |
 | Days with commits | 464 |
 | Current / longest streak (days) | 4 / 12 |
 | Repositories | 69 |
